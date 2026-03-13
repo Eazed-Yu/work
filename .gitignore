@@ -1,0 +1,18 @@
+# 实验生成的输出文件（运行时生成，不提交至版本库）
+experiment/experiment_results.png
+experiment/experiment_report.txt
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 系统文件
+.DS_Store
+Thumbs.db
